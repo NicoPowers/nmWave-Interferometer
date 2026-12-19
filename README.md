@@ -1,5 +1,13 @@
 # An Open Source Interferometer for Accurate Distance Measurements
 
+> [!NOTE]
+> **Fork Modernization & Agentic Engineering Docs (`NicoPowers/nmWave-Interferometer`):**
+> This public fork builds on [`0x23/nmWave-Interferometer`](https://github.com/0x23/nmWave-Interferometer) with an updated active BOM, bug fixes, simulation gates, and full `STM32G431` firmware development:
+> - **[AGENTS.md](AGENTS.md)** — Engineering invariants, known upstream PCB/firmware defects, and agent workstream guide.
+> - **[docs/bom-and-sourcing.md](docs/bom-and-sourcing.md)** — Verified lifecycle audit replacing obsolete parts (`PLT5 516FA`, `SFH 229`) and fixing schematic mismatches.
+> - **[docs/architecture-and-feasibility.md](docs/architecture-and-feasibility.md)** — Full study of all 6 design videos, physics calculations, and firmware architecture.
+> - **[docs/simulation-plan.md](docs/simulation-plan.md)** — 6-stage simulation-first validation plan before ordering hardware.
+
 The goal of this project is to provide plans and techniques for building an interferometer that can accurately measure changes in distance over a range of hundreds of millimeters with sub-micrometer precision. The objective is to use low-cost, widely available components and achieve a good balance between ease of manufacturing and performance.
 
 This repository is currently work in progress...
